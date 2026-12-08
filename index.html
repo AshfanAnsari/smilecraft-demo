@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SmileCraft Multispeciality Dental Clinic — Hebbal Kempapura, Bengaluru</title>
+  <meta name="description" content="Multispeciality dentistry in Hebbal Kempapura, Bengaluru — gentle, honest, and built around your comfort. Dental implants, root canal, braces, crowns, whitening, and kids dentistry.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,700..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "SmileCraft Multispeciality Dental Clinic",
+    "telephone": "+919448306103",
+    "email": "drsusmitha.periodontist@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hebbal Kempapura",
+      "addressRegion": "Bengaluru",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+  <style>
+    /* ==========================================================================
+       SMILECRAFT MULTISPECIALITY DENTAL CLINIC — PHONE-FIRST DESIGN SYSTEM
+       Canvas: 390px primary, centered max-480px column on desktop
+       Palette: Warm White #FAFAF7 | Ink #14201C | Teal #0E7C7B | Mint Glass
+       ========================================================================== */
+    :root {
+      --bg-ground: #FAFAF7;
+      --bg-backdrop: #E9EDE9;
+      --ink: #14201C;
+      --ink-muted: #4A5953;
+      --ink-soft: #64736D;
+      --teal: #0E7C7B;
+      --teal-deep: #095C5B;
+      --mint-tint: rgba(224, 243, 239, 0.62);
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-card: 26px;
+      --radius-rod: 999px;
+      --bar-clearance: 84px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 600px at 20% 0%, rgba(14, 124, 123, 0.06), transparent 60%),
+        radial-gradient(800px 600px at 85% 40%, rgba(14, 124, 123, 0.05), transparent 65%),
+        var(--bg-backdrop);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 3px;
+    }
+
+    /* Centered phone-first column (390px native, max 480px on desktop) */
+    .phone-shell {
+      width: 100%;
+      max-width: 480px;
+      min-height: 100svh;
+      margin: 0 auto;
+      background: var(--bg-ground);
+      position: relative;
+      overflow-x: clip;
+      padding-bottom: calc(var(--bar-clearance) + env(safe-area-inset-bottom, 0px));
+    }
+
+    @media (min-width: 481px) {
+      .phone-shell {
+        box-shadow:
+          0 24px 72px rgba(20, 32, 28, 0.11),
+          0 2px 10px rgba(20, 32, 28, 0.04);
+      }
+    }
+
+    /* ==========================================================================
+       HOUSE GLASS STANDARD — Solid curved rod / bevel form
+       Top specular streak, clear bright body, hard bend, base thickness shading,
+       zero flat-pane look and zero drawn outline.
+       ========================================================================== */
+    .glass-rod,
+    .glass-card {
+      position: relative;
+      overflow: hidden;
+      border: 0;
+      backdrop-filter: blur(11px) saturate(1.42) brightness(1.03);
+      -webkit-backdrop-filter: blur(11px) saturate(1.42) brightness(1.03);
+    }
+
+    .glass-rod {
+      border-radius: var(--radius-rod);
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.62) 0%,
+        rgba(232, 245, 242, 0.44) 52%,
+        rgba(206, 232, 227, 0.52) 100%
+      );
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.88),
+        inset 0 9px 14px rgba(255, 255, 255, 0.28),
+        inset 0 -7px 12px rgba(14, 124, 123, 0.14),
+        inset 0 -2px 4px rgba(20, 32, 28, 0.12),
+        0 10px 26px -8px rgba(20, 32, 28, 0.14);
+    }
+
+    .glass-rod::before {
+      content: '';
+      position: absolute;
+      top: 1px;
+      left: 4px;
+      right: 4px;
+      height: 48%;
+      border-radius: 999px;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.72) 0%,
+        rgba(255, 255, 255, 0.18) 52%,
+        rgba(255, 255, 255, 0) 100%
+      );
+    }
+
+    .glass-card {
+      border-radius: var(--radius-card);
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.84) 0%,
+        rgba(241, 249, 247, 0.72) 56%,
+        rgba(224, 241, 237, 0.78) 100%
+      );
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.92),
+        inset 0 12px 22px rgba(255, 255, 255, 0.34),
+        inset 0 -10px 18px rgba(14, 124, 123, 0.10),
+        inset 0 -2px 5px rgba(20, 32, 28, 0.09),
+        0 14px 32px -12px rgba(20, 32, 28, 0.11);
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      top: 2px;
+      left: 14px;
+      right: 14px;
+      height: 44px;
+      border-radius: 22px;
+      pointer-events: none;
+      z-index: 2;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.65) 0%,
+        rgba(255, 255, 255, 0.14) 58%,
+        rgba(255, 255, 255, 0) 100%
+      );
+    }
+
+    /* Dark-backdrop variants used inside the Hero over photography */
+    .glass-rod--hero-light {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.76) 0%,
+        rgba(242, 249, 247, 0.58) 54%,
+        rgba(222, 238, 235, 0.66) 100%
+      );
+      color: var(--ink);
+    }
+
+    .glass-rod--hero-clear {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.36) 0%,
+        rgba(240, 250, 248, 0.20) 54%,
+        rgba(24, 38, 33, 0.16) 100%
+      );
+      color: #FAFAF7;
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.78),
+        inset 0 9px 14px rgba(255, 255, 255, 0.20),
+        inset 0 -8px 14px rgba(10, 22, 18, 0.20),
+        0 12px 28px -8px rgba(10, 20, 17, 0.28);
+    }
+
+    .glass-rod--hero-clear::before {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.56) 0%,
+        rgba(255, 255, 255, 0.14) 55%,
+        rgba(255, 255, 255, 0) 100%
+      );
+    }
+
+    .glass-rod--teal {
+      background: linear-gradient(
+        180deg,
+        rgba(20, 152, 150, 0.86) 0%,
+        rgba(14, 124, 123, 0.84) 52%,
+        rgba(8, 86, 85, 0.92) 100%
+      );
+      color: #FAFAF7;
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.62),
+        inset 0 10px 16px rgba(255, 255, 255, 0.18),
+        inset 0 -8px 14px rgba(5, 42, 41, 0.36),
+        0 12px 28px -8px rgba(14, 124, 123, 0.42);
+    }
+
+    .glass-rod--teal::before {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.44) 0%,
+        rgba(255, 255, 255, 0.10) 55%,
+        rgba(255, 255, 255, 0) 100%
+      );
+    }
+
+    /* Interactive press & hover polish */
+    .tappable {
+      transition:
+        transform 160ms var(--ease-out),
+        filter 180ms var(--ease-out);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .tappable:active {
+      transform: scale(0.98);
+    }
+
+    @media (hover: hover) {
+      .tappable:hover {
+        filter: brightness(1.03);
+      }
+    }
+
+    /* Scroll reveal motion */
+    .reveal {
+      opacity: 0;
+      transform: translateY(12px);
+      transition:
+        opacity 500ms var(--ease-out),
+        transform 500ms var(--ease-out);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .marquee-track { animation: none !important; }
+      .tappable { transition: none; }
+    }
+
+    /* Shared layout containers */
+    .section {
+      padding: 28px 16px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 26px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+
+    .ico {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      display: inline-block;
+    }
+
+    /* ==========================================================================
+       1. HERO (100svh)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      height: 100svh;
+      min-height: 620px;
+      max-height: 920px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      background: #D8D4CA;
+      padding-bottom: calc(var(--bar-clearance) + env(safe-area-inset-bottom, 0px));
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      z-index: 0;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(20, 32, 28, 0.10) 0%,
+        rgba(20, 32, 28, 0.04) 28%,
+        rgba(20, 32, 28, 0.42) 56%,
+        rgba(17, 29, 25, 0.84) 84%,
+        rgba(14, 24, 21, 0.92) 100%
+      );
+    }
+
+    .hero-top {
+      position: relative;
+      z-index: 2;
+      padding: calc(16px + env(safe-area-inset-top, 0px)) 16px 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .clinic-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      max-width: 100%;
+      padding: 9px 15px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .clinic-pill .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex: none;
+      box-shadow: 0 0 0 3px rgba(14, 124, 123, 0.18);
+    }
+
+    .hero-bottom {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-copy {
+      padding: 0 18px;
+    }
+
+    /* Typography board influence: oversized condensed uppercase headline moment */
+    .hero-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-stretch: 78%;
+      font-variation-settings: 'wdth' 78, 'wght' 800;
+      font-size: clamp(38px, 11.2vw, 48px);
+      line-height: 0.94;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: #FAFAF7;
+      text-shadow: 0 4px 24px rgba(10, 18, 15, 0.42);
+    }
+
+    .hero-sub {
+      margin-top: 10px;
+      font-size: 14px;
+      line-height: 1.45;
+      font-weight: 500;
+      color: rgba(250, 250, 247, 0.92);
+      max-width: 34ch;
+      text-shadow: 0 2px 12px rgba(10, 18, 15, 0.45);
+    }
+
+    .hero-actions {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 10px;
+      padding: 0 18px;
+    }
+
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 48px;
+      padding: 0 16px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    /* Thin bottom marquee strip */
+    .hero-marquee {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(14, 24, 21, 0.42);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      overflow: hidden;
+      padding: 9px 0;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 24s linear infinite;
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-right: 14px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(250, 250, 247, 0.88);
+      white-space: nowrap;
+    }
+
+    .marquee-sep {
+      color: rgba(140, 219, 214, 0.9);
+      font-size: 13px;
+      line-height: 1;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ==========================================================================
+       2. TRUST STRIP — 3 glass chips with verified facts only
+       ========================================================================== */
+    .trust-section {
+      padding: 18px 16px 0;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .trust-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .trust-chip .ico {
+      width: 15px;
+      height: 15px;
+      color: var(--teal);
+    }
+
+    /* ==========================================================================
+       3. TREATMENTS — Bento grid (1 large featured + 4 square + 1 wide finish)
+       ========================================================================== */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
+    }
+
+    .t-card {
+      display: flex;
+      flex-direction: column;
+      padding: 10px;
+      min-width: 0;
+    }
+
+    .t-card--wide {
+      grid-column: span 2;
+      padding: 12px;
+    }
+
+    .t-media {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      background: #E6ECE9;
+    }
+
+    .t-card--wide .t-media {
+      aspect-ratio: 16 / 9;
+    }
+
+    .t-card--kids .t-media {
+      aspect-ratio: 4 / 3;
+    }
+
+    .t-card:not(.t-card--wide) .t-media {
+      aspect-ratio: 1 / 1;
+    }
+
+    .t-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .t-body {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 11px 4px 4px;
+    }
+
+    .t-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .t-card--wide .t-name {
+      font-size: 19px;
+    }
+
+    .t-desc {
+      margin-top: 5px;
+      font-size: 12.5px;
+      line-height: 1.42;
+      color: var(--ink-muted);
+      flex: 1;
+    }
+
+    .t-card--wide .t-desc {
+      font-size: 13.5px;
+    }
+
+    .t-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--teal);
+      align-self: flex-start;
+      padding: 2px 0;
+    }
+
+    .t-link .ico {
+      width: 14px;
+      height: 14px;
+      transition: transform 160ms var(--ease-out);
+    }
+
+    @media (hover: hover) {
+      .t-card:hover .t-link .ico {
+        transform: translate(2px, -2px);
+      }
+    }
+
+    /* ==========================================================================
+       4. DOCTOR — Glass card with illustrated portrait & specialist pair
+       ========================================================================== */
+    .doctor-card {
+      padding: 12px;
+    }
+
+    .doctor-media {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 900 / 672;
+      background: #EAF0EC;
+    }
+
+    .doctor-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .doctor-body {
+      position: relative;
+      z-index: 3;
+      padding: 14px 6px 6px;
+    }
+
+    .doctor-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .doctor-item {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 1.25;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(20, 32, 28, 0.08);
+    }
+
+    .doctor-item:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .doctor-note {
+      margin-top: 12px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--ink-muted);
+    }
+
+    /* ==========================================================================
+       5. WHY US — 3 rows, small generated image + heading + one line
+       ========================================================================== */
+    .why-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .why-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 11px;
+    }
+
+    .why-thumb {
+      width: 68px;
+      height: 68px;
+      flex: none;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #E8ECE7;
+      position: relative;
+      z-index: 3;
+    }
+
+    .why-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .why-copy {
+      position: relative;
+      z-index: 3;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .why-heading {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .why-line {
+      margin-top: 3px;
+      font-size: 13px;
+      line-height: 1.4;
+      color: var(--ink-muted);
+    }
+
+    /* ==========================================================================
+       6. VISIT — Area line + Call & WhatsApp glass buttons
+       ========================================================================== */
+    .visit-card {
+      padding: 20px 16px;
+      transition: box-shadow 350ms var(--ease-out);
+    }
+
+    .visit-card.is-highlighted {
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.92),
+        inset 0 12px 22px rgba(255, 255, 255, 0.34),
+        inset 0 -10px 18px rgba(14, 124, 123, 0.16),
+        0 0 0 3px rgba(14, 124, 123, 0.24),
+        0 16px 36px -12px rgba(14, 124, 123, 0.28);
+    }
+
+    .visit-inner {
+      position: relative;
+      z-index: 3;
+    }
+
+    .visit-area-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 20px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .visit-area-row .ico {
+      width: 20px;
+      height: 20px;
+      color: var(--teal);
+    }
+
+    .visit-phone {
+      margin-top: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding-left: 28px;
+    }
+
+    .visit-context {
+      display: none;
+      margin-top: 12px;
+      padding: 9px 12px;
+      border-radius: 14px;
+      background: rgba(14, 124, 123, 0.10);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--teal-deep);
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .visit-context.is-active {
+      display: flex;
+    }
+
+    .visit-context-clear {
+      border: 0;
+      background: transparent;
+      padding: 2px 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .visit-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .visit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 52px;
+      padding: 0 14px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .visit-btn--primary {
+      color: #FAFAF7;
+    }
+
+    /* ==========================================================================
+       7. FOOTER
+       ========================================================================== */
+    .site-footer {
+      padding: 30px 18px 20px;
+      text-align: center;
+    }
+
+    .footer-clinic {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .footer-email {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--teal);
+      word-break: break-word;
+    }
+
+    .footer-credit {
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .footer-note {
+      margin-top: 4px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+    }
+
+    /* ==========================================================================
+       8. STICKY BOTTOM BAR — Always visible, glass rod with 3 equal segments
+       ========================================================================== */
+    .sticky-wrap {
+      position: fixed;
+      left: 50%;
+      bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      width: calc(100% - 24px);
+      max-width: 456px;
+      z-index: 40;
+      pointer-events: none;
+    }
+
+    .sticky-bar {
+      pointer-events: auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: center;
+      height: 58px;
+      padding: 4px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.78) 0%,
+        rgba(232, 245, 242, 0.68) 54%,
+        rgba(208, 232, 227, 0.78) 100%
+      );
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.92),
+        inset 0 10px 14px rgba(255, 255, 255, 0.30),
+        inset 0 -8px 12px rgba(14, 124, 123, 0.16),
+        inset 0 -2px 4px rgba(20, 32, 28, 0.14),
+        0 14px 32px -8px rgba(20, 32, 28, 0.24);
+    }
+
+    .sticky-seg {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 100%;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      min-width: 0;
+    }
+
+    .sticky-seg + .sticky-seg::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 24%;
+      bottom: 24%;
+      width: 1px;
+      background: rgba(20, 32, 28, 0.10);
+    }
+
+    .sticky-seg--book {
+      background: linear-gradient(
+        180deg,
+        rgba(20, 152, 150, 0.92) 0%,
+        rgba(14, 124, 123, 0.92) 56%,
+        rgba(9, 92, 91, 0.96) 100%
+      );
+      color: #FAFAF7;
+      box-shadow:
+        inset 0 1.5px 2px rgba(255, 255, 255, 0.56),
+        inset 0 -4px 8px rgba(6, 48, 47, 0.30),
+        0 4px 12px rgba(14, 124, 123, 0.28);
+    }
+
+    .sticky-seg--book::after {
+      display: none !important;
+    }
+
+    .sticky-seg .ico {
+      width: 17px;
+      height: 17px;
+    }
+
+    .sticky-seg:not(.sticky-seg--book) .ico {
+      color: var(--teal);
+    }
+  </style>
+</head>
+<body>
+  <div class="phone-shell">
+    <main>
+      <!-- ================================================================
+           1. HERO (100svh)
+           ================================================================ -->
+      <section class="hero" aria-label="Introduction">
+        <img
+          class="hero-bg"
+          src="assets/hero-clinic.webp"
+          alt="Sunlit interior of SmileCraft Multispeciality Dental Clinic with natural wood cabinetry and a calm teal dental chair"
+          width="768"
+          height="1376"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <header class="hero-top">
+          <div class="clinic-pill glass-rod glass-rod--hero-light">
+            <span class="dot" aria-hidden="true"></span>
+            <span>SmileCraft Multispeciality Dental Clinic</span>
+          </div>
+        </header>
+
+        <div class="hero-bottom">
+          <div class="hero-copy">
+            <h1 class="hero-title">A calmer kind of dental care.</h1>
+            <p class="hero-sub">Multispeciality dentistry in Hebbal Kempapura — gentle, honest, and built around your comfort.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#visit" class="hero-btn glass-rod glass-rod--teal tappable" id="heroBookBtn">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="17" rx="3"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+                <path d="M9 15l2 2 4-4"></path>
+              </svg>
+              <span>Book a visit</span>
+            </a>
+            <a href="tel:+919448306103" class="hero-btn glass-rod glass-rod--hero-clear tappable" id="heroCallBtn">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Call</span>
+            </a>
+          </div>
+
+          <div class="hero-marquee" aria-label="Clinic treatments">
+            <div class="marquee-track">
+              <div class="marquee-group">
+                <span>Dental Implants</span><span class="marquee-sep" aria-hidden="true">&middot;</span>
+                <span>Root Canal Treatment</span><span class="marquee-sep" aria-hidden="true">&middot;</span>
+                <span>Braces &amp; Aligners</span><span class="marquee-sep" aria-hidden="true">&middot;</span>
+                <span>Crowns &amp; Bridges</span><span class="marquee-sep" aria-hidden="true">&middot;</span>
+                <span>Teeth Whitening</span><span class="marquee-sep" aria-hidden="true">&middot;</span>
+                <span>Kids Dentistry</span><span class="marquee-sep" aria-hidden="true">&middot;</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>Dental Implants</span><span class="marquee-sep">&middot;</span>
+                <span>Root Canal Treatment</span><span class="marquee-sep">&middot;</span>
+                <span>Braces &amp; Aligners</span><span class="marquee-sep">&middot;</span>
+                <span>Crowns &amp; Bridges</span><span class="marquee-sep">&middot;</span>
+                <span>Teeth Whitening</span><span class="marquee-sep">&middot;</span>
+                <span>Kids Dentistry</span><span class="marquee-sep">&middot;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           2. TRUST STRIP — 3 glass chips (verified facts only)
+           ================================================================ -->
+      <section class="trust-section" aria-label="Clinic highlights">
+        <div class="trust-strip">
+          <div class="trust-chip glass-rod reveal">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+            <span>Multispeciality clinic</span>
+          </div>
+          <div class="trust-chip glass-rod reveal">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Hebbal Kempapura, Bengaluru</span>
+          </div>
+          <div class="trust-chip glass-rod reveal">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+            <span>On Practo</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           3. TREATMENTS — Bento grid (no prices, consultation-first)
+           ================================================================ -->
+      <section class="section" id="treatments" aria-labelledby="treatments-heading">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Treatments</p>
+            <h2 class="section-title" id="treatments-heading">Care built around comfort</h2>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <article class="t-card t-card--wide glass-card tappable reveal">
+            <div class="t-media">
+              <img src="assets/treatment-implants.webp" alt="Ceramic dental implant crown resting on warm travertine stone" width="900" height="502" loading="lazy">
+            </div>
+            <div class="t-body">
+              <h3 class="t-name">Dental Implants</h3>
+              <p class="t-desc">Permanent replacements that look, feel, and work like your own teeth.</p>
+              <a href="#visit" class="t-link" data-treatment="Dental Implants">
+                <span>Book a consultation</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="t-card glass-card tappable reveal">
+            <div class="t-media">
+              <img src="assets/treatment-root-canal.webp" alt="Dental surgical microscope lens in sunlit treatment room" width="640" height="640" loading="lazy">
+            </div>
+            <div class="t-body">
+              <h3 class="t-name">Root Canal Treatment</h3>
+              <p class="t-desc">Single-visit, microscope-guided relief from tooth pain.</p>
+              <a href="#visit" class="t-link" data-treatment="Root Canal Treatment">
+                <span>Book a consultation</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="t-card glass-card tappable reveal">
+            <div class="t-media">
+              <img src="assets/treatment-braces.webp" alt="Clear orthodontic aligners and braces tray" width="640" height="640" loading="lazy">
+            </div>
+            <div class="t-body">
+              <h3 class="t-name">Braces &amp; Aligners</h3>
+              <p class="t-desc">Straighten discreetly with clear aligners or classic braces.</p>
+              <a href="#visit" class="t-link" data-treatment="Braces & Aligners">
+                <span>Book a consultation</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="t-card glass-card tappable reveal">
+            <div class="t-media">
+              <img src="assets/treatment-crowns.webp" alt="Natural ceramic dental crown restoration" width="640" height="640" loading="lazy">
+            </div>
+            <div class="t-body">
+              <h3 class="t-name">Crowns &amp; Bridges</h3>
+              <p class="t-desc">Strong, natural-looking restorations matched to your smile.</p>
+              <a href="#visit" class="t-link" data-treatment="Crowns & Bridges">
+                <span>Book a consultation</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="t-card glass-card tappable reveal">
+            <div class="t-media">
+              <img src="assets/treatment-whitening.webp" alt="Gentle in-clinic teeth whitening care" width="640" height="640" loading="lazy">
+            </div>
+            <div class="t-body">
+              <h3 class="t-name">Teeth Whitening</h3>
+              <p class="t-desc">A brighter smile in one sitting, gentle on enamel.</p>
+              <a href="#visit" class="t-link" data-treatment="Teeth Whitening">
+                <span>Book a consultation</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="t-card t-card--wide t-card--kids glass-card tappable reveal">
+            <div class="t-media">
+              <img src="assets/treatment-kids.webp" alt="Soft pastel-mint child toothbrush beside a ceramic cup in a calm washroom" width="900" height="672" loading="lazy">
+            </div>
+            <div class="t-body">
+              <h3 class="t-name">Kids Dentistry</h3>
+              <p class="t-desc">Patient, friendly care that makes children feel safe.</p>
+              <a href="#visit" class="t-link" data-treatment="Kids Dentistry">
+                <span>Book a consultation</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4. DOCTOR — Glass card with portrait illustration & specialist team
+           ================================================================ -->
+      <section class="section" id="doctors" aria-labelledby="doctors-heading">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Doctors</p>
+            <h2 class="section-title" id="doctors-heading">Meet your specialists</h2>
+          </div>
+        </div>
+
+        <article class="doctor-card glass-card reveal">
+          <div class="doctor-media">
+            <img
+              src="assets/doctors-portrait.webp"
+              alt="Illustrated portrait of Dr. Susmitha S and Dr. Hemanth Dalvi in white clinic coats"
+              width="900"
+              height="672"
+              loading="lazy"
+            >
+          </div>
+          <div class="doctor-body">
+            <ul class="doctor-list">
+              <li class="doctor-item">Dr. Susmitha S &mdash; Periodontist</li>
+              <li class="doctor-item">Dr. Hemanth Dalvi &mdash; Dental Surgeon</li>
+            </ul>
+            <p class="doctor-note">A specialist team for complete family dental care.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ================================================================
+           5. WHY US — 3 rows (thumbnail + heading + one line)
+           ================================================================ -->
+      <section class="section" id="why-us" aria-labelledby="why-heading">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Why us</p>
+            <h2 class="section-title" id="why-heading">Built around your ease</h2>
+          </div>
+        </div>
+
+        <div class="why-list">
+          <article class="why-row glass-card reveal">
+            <div class="why-thumb">
+              <img src="assets/why-specialists.webp" alt="Neatly aligned stainless steel dental mirrors on linen" width="320" height="320" loading="lazy">
+            </div>
+            <div class="why-copy">
+              <h3 class="why-heading">Specialists, not generalists</h3>
+              <p class="why-line">every treatment by a trained specialist.</p>
+            </div>
+          </article>
+
+          <article class="why-row glass-card reveal">
+            <div class="why-thumb">
+              <img src="assets/why-transparent.webp" alt="Clean consultation tray and natural light" width="320" height="320" loading="lazy">
+            </div>
+            <div class="why-copy">
+              <h3 class="why-heading">Transparent advice</h3>
+              <p class="why-line">we explain every option before we begin.</p>
+            </div>
+          </article>
+
+          <article class="why-row glass-card reveal">
+            <div class="why-thumb">
+              <img src="assets/why-gentle.webp" alt="Warm calm clinic environment detail" width="320" height="320" loading="lazy">
+            </div>
+            <div class="why-copy">
+              <h3 class="why-heading">Gentle by design</h3>
+              <p class="why-line">comfort checks at every step of your visit.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           6. VISIT — Area line + Call & WhatsApp glass buttons
+           ================================================================ -->
+      <section class="section" id="visit" aria-labelledby="visit-heading">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Visit</p>
+            <h2 class="section-title" id="visit-heading">Book your visit</h2>
+          </div>
+        </div>
+
+        <div class="visit-card glass-card reveal" id="visitCard">
+          <div class="visit-inner">
+            <div class="visit-area-row">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Hebbal Kempapura, Bengaluru</span>
+            </div>
+            <p class="visit-phone">+91 9448306103</p>
+
+            <div class="visit-context" id="visitContext" role="status" aria-live="polite">
+              <span id="visitContextLabel"></span>
+              <button type="button" class="visit-context-clear" id="visitContextClear" aria-label="Clear selected treatment">Clear</button>
+            </div>
+
+            <div class="visit-actions">
+              <a href="tel:+919448306103" class="visit-btn glass-rod glass-rod--teal visit-btn--primary tappable" id="visitCallBtn">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>Call</span>
+              </a>
+              <a href="https://wa.me/919448306103" target="_blank" rel="noopener noreferrer" class="visit-btn glass-rod tappable" id="visitWhatsappBtn">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         7. FOOTER
+         ================================================================ -->
+    <footer class="site-footer">
+      <p class="footer-clinic">SmileCraft Multispeciality Dental Clinic</p>
+      <a class="footer-email" href="mailto:drsusmitha.periodontist@gmail.com">drsusmitha.periodontist@gmail.com</a>
+      <p class="footer-credit">Demo website concept by Vitrine Labs</p>
+      <p class="footer-note">This is a design demo. For appointments, call the clinic directly.</p>
+    </footer>
+  </div>
+
+  <!-- ================================================================
+       8. STICKY BOTTOM BAR — Always visible, glass rod
+       ================================================================ -->
+  <nav class="sticky-wrap" aria-label="Quick contact actions">
+    <div class="sticky-bar glass-rod">
+      <a href="tel:+919448306103" class="sticky-seg tappable" id="barCallBtn">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span>Call</span>
+      </a>
+      <a href="https://wa.me/919448306103" target="_blank" rel="noopener noreferrer" class="sticky-seg tappable" id="barWhatsappBtn">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+      <a href="#visit" class="sticky-seg sticky-seg--book tappable" id="barBookBtn">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="17" rx="3"></rect>
+          <line x1="16" y1="2" x2="16" y2="6"></line>
+          <line x1="8" y1="2" x2="8" y2="6"></line>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+          <path d="M9 15l2 2 4-4"></path>
+        </svg>
+        <span>Book</span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* --------------------------------------------------------------------
+         1. Staggered reveal-on-scroll (translateY 12px + fade, 500ms ease-out)
+         -------------------------------------------------------------------- */
+      const revealEls = Array.from(document.querySelectorAll('.reveal'));
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        let batchIndex = 0;
+        let batchTimer = null;
+
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            const delay = Math.min(batchIndex * 60, 240);
+            entry.target.style.setProperty('--reveal-delay', delay + 'ms');
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+            batchIndex += 1;
+            clearTimeout(batchTimer);
+            batchTimer = setTimeout(function () { batchIndex = 0; }, 120);
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+
+      /* --------------------------------------------------------------------
+         2. Smooth scroll to #visit + highlight & treatment consultation prefill
+         -------------------------------------------------------------------- */
+      const visitSection = document.getElementById('visit');
+      const visitCard = document.getElementById('visitCard');
+      const visitContext = document.getElementById('visitContext');
+      const visitContextLabel = document.getElementById('visitContextLabel');
+      const visitContextClear = document.getElementById('visitContextClear');
+      const visitWhatsappBtn = document.getElementById('visitWhatsappBtn');
+      const BASE_WA = 'https://wa.me/919448306103';
+
+      function highlightVisit() {
+        visitCard.classList.add('is-highlighted');
+        setTimeout(function () {
+          visitCard.classList.remove('is-highlighted');
+        }, 1200);
+      }
+
+      function scrollToVisit(treatmentName) {
+        if (treatmentName) {
+          visitContextLabel.textContent = 'Consultation: ' + treatmentName;
+          visitContext.classList.add('is-active');
+          visitWhatsappBtn.href = BASE_WA + '?text=' + encodeURIComponent(
+            'Hi SmileCraft, I would like to book a consultation for ' + treatmentName + '.'
+          );
+        }
+        visitSection.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
+        highlightVisit();
+      }
+
+      document.querySelectorAll('a[href="#visit"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const treatment = link.getAttribute('data-treatment');
+          scrollToVisit(treatment);
+        });
+      });
+
+      visitContextClear.addEventListener('click', function () {
+        visitContext.classList.remove('is-active');
+        visitContextLabel.textContent = '';
+        visitWhatsappBtn.href = BASE_WA;
+      });
+    })();
+  </script>
+</body>
+</html>
